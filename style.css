@@ -1,0 +1,25 @@
+body{
+    display:grid;
+    grid-template-areas: 
+    "cabeca cabeca cabeca"
+    "braco braco braco"
+    "perna perna perna;"
+    grid-template-rows: 200px 600px 150px;
+    grid-template-columns: 200px auto auto;     
+}
+header {
+    grid-area: cabeca;
+    background-color: blue;
+}
+    aside{
+    grid-area: braco;
+    background-color: purple;
+}
+main{
+    grid-area: corpo;
+    background-color: green;
+}
+footer{
+    grid-area: corpo;
+    background-color: brown;
+}
